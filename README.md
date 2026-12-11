@@ -6,7 +6,7 @@
   </a>
 
   <h1>Hi, I'm Rajoharitiana Raharison 👋</h1>
-  <p><strong>Front-end Developer · L3 IT Student at Haute École d'Informatique (HEI)</strong></p>
+  <p><strong>Front-end Developer | React.js, Next.js & TypeScript</strong></p>
 
   <a href="https://www.linkedin.com/in/rajoharitiana-raharison-27r7h17a37/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
