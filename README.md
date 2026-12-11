@@ -21,11 +21,13 @@
 
 ## About Me
 
-I'm an L3 IT student at **Haute École d'Informatique (HEI)**, focused on building responsive, accessible, and user-friendly web applications.
+I'm a **Front-end Developer** with a strong focus on building responsive, accessible, and user-friendly web applications.
 
-My main stack includes **JavaScript, TypeScript, React, Next.js, and Tailwind CSS**. I care about maintainable code, performance, accessibility, and the details that make a web interface intuitive to use.
+My main stack includes **JavaScript, TypeScript, React, Next.js, and Tailwind CSS**. I care about writing clean, maintainable code and creating performant, accessible interfaces with attention to detail and user experience.
 
-I'm currently exploring back-end development with **NestJS, Ruby, and Ruby on Rails**. I'm open to **front-end internships and junior developer opportunities** where I can contribute, learn from a team, and keep growing as a developer.
+I'm continuously expanding my skills in back-end development, currently exploring **NestJS, Ruby, and Ruby on Rails** to strengthen my full-stack development capabilities.
+
+I'm open to **junior front-end developer opportunities** where I can contribute to meaningful projects, collaborate with a team, and continue growing as a developer.
 
 <p align="center">
   <a href="https://www.codewars.com/users/RaJharit77">
